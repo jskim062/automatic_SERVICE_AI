@@ -1,0 +1,18 @@
+{
+    "디폴트": {
+        "instruction": "추가 지시사항 없음",
+        "saved_command": ""
+    },
+    "chrome": {
+        "instruction": "잘따르기",
+        "saved_command": ""
+    },
+    "음악 플레이": {
+        "instruction": "잘따르기",
+        "saved_command": ""
+    },
+    "검색 기능": {
+        "instruction": "잘 따르끼",
+        "saved_command": ""
+    }
+}

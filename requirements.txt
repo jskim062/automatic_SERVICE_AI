@@ -1,0 +1,6 @@
+mss
+google-genai
+pillow
+pydirectinput
+python-dotenv
+pynput
